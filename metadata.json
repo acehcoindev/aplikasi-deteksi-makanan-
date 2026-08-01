@@ -1,0 +1,11 @@
+{
+  "name": "Remix Pendeteksi-makanan-halal-AI---versi-Rudal-Iran-1",
+  "description": "Imported from GitHub: acehcoindev/Pendeteksi-makanan-halal-AI---versi-Rudal-Iran-1",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

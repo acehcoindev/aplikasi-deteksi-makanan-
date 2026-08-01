@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Scanner Reticle Frame -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32,42 L32,32 L42,32 M66,32 L76,32 L76,42 M32,66 L32,76 L42,76 M66,76 L76,76 L76,66"/>
+
+    <!-- Central Food Bowl & Steam/Leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,54 C36,63.9 44.1,72 54,72 C63.9,72 72,63.9 72,54 L36,54 Z"/>
+    
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,36 C47,36 43,42 43,49 L65,49 C65,42 61,36 54,36 Z"/>
+
+    <!-- AI Spark Star -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M70,36 C70,33.5 72.5,31 75,31 C72.5,31 70,28.5 70,26 C70,28.5 67.5,31 65,31 C67.5,31 70,33.5 70,36 Z"/>
+</vector>
